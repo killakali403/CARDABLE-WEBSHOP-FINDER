@@ -2,3 +2,8 @@ adyen
 stripe
 shopify
 mollie
+amex
+visa
+mastercard
+discover
+flecxicity
